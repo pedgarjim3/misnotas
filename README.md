@@ -1,0 +1,2 @@
+# Mis notas
+Sube todos estos archivos a la raíz de un repositorio de GitHub. En Settings > Pages, selecciona Deploy from a branch, main y / (root). Abre la URL HTTPS publicada. En Android (Chrome), menú > Instalar aplicación o Añadir a pantalla de inicio. En iPhone (Safari), Compartir > Añadir a pantalla de inicio. La primera visita necesita conexión. Los datos son locales, no se sincronizan entre dispositivos. Exporta copias desde Ajustes. No hay widget nativo. Las notas iniciales son ejemplos eliminables desde Ajustes.
