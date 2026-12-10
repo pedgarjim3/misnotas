@@ -1,4 +1,4 @@
-const CACHE = 'midia-public-v3';
+const CACHE = 'midia-plan-general-v4';
 
 self.addEventListener('install', e => {
   e.waitUntil(
